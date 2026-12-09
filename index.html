@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Everywhere Mom aka Nana Found Us</title>
+<meta name="description" content="Every mile was closer with you here. A family road story in photos.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Everywhere Mom aka Nana Found Us">
+<meta property="og:description" content="Every mile was closer with you here.">
+<meta property="og:image" content="og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Everywhere Mom aka Nana Found Us">
+<meta name="twitter:description" content="Every mile was closer with you here.">
+<meta name="twitter:image" content="og.png">
+<meta name="theme-color" content="#f1e1d4">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='50' font-size='52'%3E%F0%9F%A7%A1%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="orn" aria-hidden="true"><span>&#10022;</span><span class="heart">&#9829;</span><span>&#10022;</span></div>
+  <p class="eyebrow" id="eyebrow"></p>
+  <h1 id="title">Everywhere Mom aka Nana Found Us</h1>
+  <p class="subtitle" id="subtitle">Every mile was closer with you here.</p>
+  <p class="stats" id="stats"></p>
+</header>
+
+<main class="layout">
+  <section class="main-col">
+    <div class="panel map-panel">
+      <div class="toolbar"><div class="tabs" id="tabs" role="tablist" aria-label="Filter by year"></div></div>
+      <div id="map" aria-label="Map of our stops"></div>
+      <div class="legend" aria-hidden="true">
+        <span><i class="dot gold">&#9733;</i> National park</span>
+        <span><i class="dot teal">&#9733;</i> State park</span>
+        <span><i class="dot rose">&#9829;</i> Family</span>
+        <span><i class="dot teal">&bull;</i> Other stops</span>
+      </div>
+    </div>
+    <article class="panel stop-card" id="card" aria-live="polite"></article>
+  </section>
+
+  <aside class="panel side" id="side">
+    <p class="side-eyebrow">CHOOSE A MEMORY</p>
+    <h2 class="side-title">Every stop along the way</h2>
+    <ol class="stop-list" id="list"></ol>
+  </aside>
+</main>
+
+<footer class="foot">
+  <div class="heart" aria-hidden="true">&#9829;</div>
+  <p class="foot-main" id="foot-main"></p>
+  <p class="foot-small" id="foot-small"></p>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+  <div class="lb-bg" id="lb-bg"></div>
+  <button class="lb-close" id="lb-close" aria-label="Close">&#10005;</button>
+  <button class="lb-nav lb-prev" id="lb-prev" aria-label="Previous photo">&#8249;</button>
+  <figure class="lb-fig"><img id="lb-img" alt=""></figure>
+  <button class="lb-nav lb-next" id="lb-next" aria-label="Next photo">&#8250;</button>
+  <div class="lb-cap"><span id="lb-name"></span><span id="lb-count"></span></div>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script src="config.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
